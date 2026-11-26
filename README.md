@@ -42,23 +42,6 @@ My team compared arm designs, selected a larger dual-arm configuration, printed 
 
 The completed system operated through Bluetooth controller input and demonstrated gripping, lifting, and multi-joint movement with both arms. During testing, I adjusted servo ranges and controller behavior to reduce binding and make motion more predictable.
 
-## Project Work
-
-- ESP32 Bluetooth control
-- Xbox controller input through Bluepad32
-- PCA9685 PWM servo driving
-- Multi-servo calibration and motion mapping
-- 3D-printed robotics assembly
-- Practical mechanical/electrical debugging
-
-## Still To Document
-
-- Add firmware source and channel mapping.
-- Add a power-wiring diagram and servo-supply notes.
-- Add measured current draw under load.
-- Add photos of the controller/electronics wiring.
-- Add demo media showing movement and controller mapping.
-
 ## Portfolio
 
 Portfolio page: [Dual Robotic Arms](https://wchowellarchive.web.app/Projects/RobotArmsProject/RobotArmsProject.html)
