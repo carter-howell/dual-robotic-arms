@@ -1,6 +1,6 @@
 # Dual Robotic Arms With ESP32 Bluetooth Control
 
-Status: Completed and working robotics project
+Status: Completed
 
 I built this dual robotic arm system to control two 3D-printed arms with an Xbox controller through an ESP32, Bluepad32, and PCA9685 PWM servo drivers. The build involved servo calibration, Bluetooth input mapping, mechanical assembly, and debugging a high-servo-count system.
 
